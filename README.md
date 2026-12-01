@@ -1,50 +1,75 @@
-# Yiyu Works · Skills
+<p align="center">
+  <a href="https://ui.yiyuworks.com">
+    <img src="https://raw.githubusercontent.com/yiyu-works/yiyu-works/main/assets/header.svg" alt="一鱼 · YIYU® Agent Skills" width="100%" />
+  </a>
+</p>
 
-把经验写成工作流，把想法做成作品。
+<h1 align="center">YIYU Agent Skills · 一鱼实战技能集</h1>
 
-十个免费 Agent Skills，围绕项目表达、产品界面和内容交付。**0.1.0 实验版**：流程、模板与本地辅助工具已提供，模型效果尚未完成跨宿主评测。不是 oil-oil 的官方项目，也不是其 Pro 版本。
+<p align="center">
+  <strong>专治 AI 写网页「丑、卡、难上线」的 6 个硬核实战 Agent Skills。</strong><br />
+  兼容 Claude Code · Cursor · Codex · MIT 开源
+</p>
 
-| Skill | 用途 | 资源 |
-|---|---|---|
-| [readme-polish](skills/readme-polish) | 项目 README 整理 | [示例](examples/readme-polish) · [验收](evaluations/readme-polish/cases.md) |
-| [ui-design](skills/ui-design) | 界面设计与探索 | [示例](examples/ui-design) · [验收](evaluations/ui-design/cases.md) |
-| [frontend-check](skills/frontend-check) | 前端状态与交互检查 | [示例](examples/frontend-check) · [验收](evaluations/frontend-check/cases.md) |
-| [clear-writing](skills/clear-writing) | 清晰产品文案 | [示例](examples/clear-writing) · [验收](evaluations/clear-writing/cases.md) |
-| [html-report](skills/html-report) | 单页 HTML 报告 | [示例](examples/html-report) · [验收](evaluations/html-report/cases.md) |
-| [web-slides](skills/web-slides) | 可编辑网页演示 | [示例](examples/web-slides) · [验收](evaluations/web-slides/cases.md) |
-| [web-motion](skills/web-motion) | 网页交互动效 | [示例](examples/web-motion) · [验收](evaluations/web-motion/cases.md) |
-| [icon-set](skills/icon-set) | 统一风格图标集 | [示例](examples/icon-set) · [验收](evaluations/icon-set/cases.md) |
-| [cover-maker](skills/cover-maker) | 真实内容封面 | [示例](examples/cover-maker) · [验收](evaluations/cover-maker/cases.md) |
-| [video-to-article](skills/video-to-article) | 视频转图文文章 | [示例](examples/video-to-article) · [验收](evaluations/video-to-article/cases.md) |
+<p align="center">
+  <a href="https://ui.yiyuworks.com"><strong>🧪 在线试玩交互工作台 (ui.yiyuworks.com)</strong></a> &nbsp;·&nbsp;
+  <a href="https://book.yiyuworks.com"><strong>📖 一鱼实战手册 (book.yiyuworks.com)</strong></a> &nbsp;·&nbsp;
+  <a href="https://yiyuworks.com"><strong>🌐 工作室主页</strong></a>
+</p>
 
-## 模板预览
+---
 
-以下为本库原创模板的实际浏览器截图，不代表模型在其他项目上的生成效果。
+## 快速安装 · Quick Start
 
-![可编辑封面模板](docs/previews/cover-landscape.png)
-
-![单页报告模板](docs/previews/report-desktop.png)
-
-## 安装
-
-选择需要的技能，不必安装全部：
+一键安装全部一鱼实战 Skills，或按需指定单个技能：
 
 ```bash
-npx skills add yiyu-works/skills --skill readme-polish
+# 安装全部技能
+npx skills add yiyu-works/skills
+
+# 或按需安装单个技能
+npx skills add yiyu-works/skills --skill yiyu-anti-slop
 ```
 
-首次使用会由包管理器下载第三方安装工具。也可手动复制单个完整技能目录。详细步骤与依赖见 [安装说明](docs/installation.md) 和 [兼容范围](docs/compatibility.md)。
+安装完成后，在 Claude Code / Cursor 中直接用自然语言调用，例如：
 
 ```text
-使用 $readme-polish 整理当前仓库 README，核对事实与安装步骤。
+使用 yiyu-anti-slop 重构当前落地页，洗掉紫蓝渐变与廉价阴影，改用暖白方格纸编辑部风格。
 ```
 
-## 能力与边界
+---
 
-技能需要宿主Agent负责读写文件、调用工具和理解内容。图片生成、视觉检查、浏览器和转录能力取决于宿主；本库不提供模型服务，也不会自动配置密钥或发布内容。
+## 核心技能矩阵 · 6 Flagship Skills
 
-- [验证记录](evaluations/RESULTS.md)：区分脚本检查、模板浏览器检查与未完成的效果评测。
-- [来源说明](THIRD_PARTY_NOTICES.md)：研究参考与许可边界。
-- [反馈与贡献](CONTRIBUTING.md) · [维护政策](docs/support-policy.md)
+每个技能都针对独立开发者做 AI 产品时的真实卡点，并在 [ui.yiyuworks.com](https://ui.yiyuworks.com) 配有**在线可交互工作台**：
 
-原创代码与文档采用 [MIT](LICENSE)。用户输入、外部素材和生成服务受各自许可约束。
+| 编号 | Skill | 分类 | 解决什么真实问题？ | 源码 |
+| :---: | :--- | :---: | :--- | :---: |
+| `01` | **`yiyu-anti-slop`** | 视觉重构 | 洗掉 AI 默认紫蓝渐变、过重发光阴影与拥挤排版，内置 4 套编辑部色板与视觉减法清单。 | [`SKILL.md`](skills/yiyu-anti-slop/SKILL.md) |
+| `02` | **`yiyu-saas-landing`** | 商业转化 | 首屏互动体验、买断锚点定价、软付费墙截断，以及 Creem / Stripe 收款过审条款自查。 | [`SKILL.md`](skills/yiyu-saas-landing/SKILL.md) |
+| `03` | **`yiyu-ai-ux`** | 交互工程 | 解决 AI 对话流式闪烁、抢用户滚动条、15 秒干转圈和断网丢字 4 大高频卡点。 | [`SKILL.md`](skills/yiyu-ai-ux/SKILL.md) |
+| `04` | **`yiyu-motion-launch`** | 推广动效 | 不用剪辑和口播，用代码驱动网页前后对比录屏，输出 9:16（小红书）与 16:9（X）宣传短片。 | [`SKILL.md`](skills/yiyu-motion-launch/SKILL.md) |
+| `05` | **`yiyu-cover-craft`** | 视觉资产 | 纯画面无字生图规范 + 左侧暗角安全区前端叠字 + 批量压至 100KB 内。 | [`SKILL.md`](skills/yiyu-cover-craft/SKILL.md) |
+| `06` | **`yiyu-browser-qa`** | 质量验收 | 拒绝“编译通过就上线”：桌面（1280px）+ 手机（390px）双视口零报错、零坏图验收清单。 | [`SKILL.md`](skills/yiyu-browser-qa/SKILL.md) |
+
+---
+
+## 配套生态 · YIYU Ecosystem
+
+- **🧪 [Yiyu UI 2.0 (`ui.yiyuworks.com`)](https://ui.yiyuworks.com)** — 6 个在线交互工作台：现场切换去 AI 味色板、测试流式断网续传、模拟软付费墙、预览 9:16 分镜轴。
+- **📖 [一鱼手册 (`book.yiyuworks.com`)](https://book.yiyuworks.com)** — 大白话交互式实战指南，把每个技能背后的踩坑复盘与完整代码讲透。
+- **🌐 [一鱼工作室 (`yiyuworks.com`)](https://yiyuworks.com)** — 品牌主页与全线产品入口。
+
+---
+
+<details>
+<summary>归档目录：早期 v0.1.0 实验版基础技能（10 个，保留向后兼容）</summary>
+
+- [`readme-polish`](skills/readme-polish) · [`ui-design`](skills/ui-design) · [`frontend-check`](skills/frontend-check) · [`clear-writing`](skills/clear-writing) · [`html-report`](skills/html-report)
+- [`web-slides`](skills/web-slides) · [`web-motion`](skills/web-motion) · [`icon-set`](skills/icon-set) · [`cover-maker`](skills/cover-maker) · [`video-to-article`](skills/video-to-article)
+
+</details>
+
+---
+
+MIT License · © 一鱼 · YIYU® · 反馈与交流：[frankrealm@qq.com](mailto:frankrealm@qq.com)
