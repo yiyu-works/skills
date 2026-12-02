@@ -1,0 +1,51 @@
+{
+  "name": "product-tour-demo",
+  "url": "https://yiyuworks.com/",
+  "theme": "obsidian-brass",
+  "viewport": { "width": 1280, "height": 800 },
+  "hook": {
+    "badge": "INDIE STUDIO LAUNCH",
+    "title": "15 秒看懂：独立 AI 产品矩阵",
+    "subtitle": "手册 · 开源 UI 实验室 · 代码动效 · 图像工作台"
+  },
+  "endCard": {
+    "durationSec": 2.4,
+    "badge": "YIYU® · 一鱼独立产品",
+    "headline": "把 AI 想法打磨成真产品。",
+    "brand": "Build better products.",
+    "url": "yiyuworks.com"
+  },
+  "actions": [
+    {
+      "type": "wait",
+      "ms": 900,
+      "caption": "01 · 简洁清晰的首屏，一句讲清你在做什么"
+    },
+    {
+      "type": "scroll",
+      "y": 480,
+      "smoothMs": 750,
+      "holdMs": 700,
+      "caption": "02 · 实体交互舞台，不用枯燥文字也能玩起来"
+    },
+    {
+      "type": "click",
+      "text": "黑曜石",
+      "moveMs": 550,
+      "zoom": 1.22,
+      "holdMs": 1100,
+      "caption": "03 · 点击直达核心交互与一行命令行安装"
+    },
+    {
+      "type": "resetZoom",
+      "holdMs": 450
+    },
+    {
+      "type": "scroll",
+      "y": 1480,
+      "smoothMs": 950,
+      "holdMs": 1200,
+      "caption": "04 · 开源 6 个硬核实战 Skills，免费安装使用"
+    }
+  ]
+}

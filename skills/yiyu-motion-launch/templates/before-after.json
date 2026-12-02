@@ -1,0 +1,71 @@
+{
+  "name": "before-after-demo",
+  "url": "https://yiyuworks.com/",
+  "theme": "cream-paper",
+  "viewport": { "width": 1280, "height": 800 },
+  "hook": {
+    "badge": "3 秒洗掉网页「AI 味」",
+    "title": "普通 AI 模板 vs 编辑部质感",
+    "subtitle": "不用重学设计，点一下亲眼看区别"
+  },
+  "endCard": {
+    "durationSec": 2.4,
+    "badge": "YIYU® · 一鱼实战",
+    "headline": "Build better products.",
+    "brand": "一鱼手册 × Yiyu UI & Skills",
+    "url": "yiyuworks.com"
+  },
+  "actions": [
+    {
+      "type": "wait",
+      "ms": 600,
+      "caption": "AI 写出来的网页，往往一眼廉价模板感"
+    },
+    {
+      "type": "scroll",
+      "selector": "article",
+      "smoothMs": 700,
+      "holdMs": 300
+    },
+    {
+      "type": "click",
+      "text": "点我看 AI 默认味",
+      "moveMs": 600,
+      "zoom": 1.28,
+      "holdMs": 1400,
+      "caption": "刺眼紫蓝渐变 + 发光阴影，用户 3 秒就关闭"
+    },
+    {
+      "type": "click",
+      "text": "一键洗掉 AI 味",
+      "moveMs": 450,
+      "zoom": 1.28,
+      "holdMs": 1400,
+      "caption": "暖白纸感 + 1px 细边框 + 充足留白，质感立刻出来"
+    },
+    {
+      "type": "resetZoom",
+      "holdMs": 550
+    },
+    {
+      "type": "click",
+      "text": "黑曜石",
+      "moveMs": 550,
+      "zoom": 1.24,
+      "holdMs": 1100,
+      "caption": "内置多套成熟配色，一键切换立刻可用"
+    },
+    {
+      "type": "click",
+      "text": "鼠尾草",
+      "moveMs": 450,
+      "zoom": 1.24,
+      "holdMs": 1100,
+      "caption": "直接带走整套 CSS 变量，告别拼凑感"
+    },
+    {
+      "type": "resetZoom",
+      "holdMs": 500
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "feature-zoom-demo",
+  "url": "https://ui.yiyuworks.com/",
+  "theme": "studio-gradient",
+  "viewport": { "width": 1280, "height": 800 },
+  "hook": {
+    "badge": "LIVE WORKBENCH",
+    "title": "打开网页就能亲手调参数的交互实验室",
+    "subtitle": "6 个 AI/SaaS 真实卡点工作台，免费试玩"
+  },
+  "endCard": {
+    "durationSec": 2.4,
+    "badge": "YIYU UI 2.0",
+    "headline": "Make AI build with craft.",
+    "brand": "6 个实战 Skills × 6 个交互工作台",
+    "url": "ui.yiyuworks.com"
+  },
+  "actions": [
+    {
+      "type": "wait",
+      "ms": 700,
+      "caption": "一行命令装进 Claude Code 或 Cursor"
+    },
+    {
+      "type": "click",
+      "text": "交互案例画廊",
+      "moveMs": 550,
+      "holdMs": 900,
+      "caption": "专为 AI 写网页常见的 6 个真实坑打造"
+    },
+    {
+      "type": "click",
+      "text": "AI 味对比重构台",
+      "moveMs": 550,
+      "zoom": 1.15,
+      "holdMs": 1600,
+      "caption": "桌面与手机 390px 双视口同框切换对比"
+    },
+    {
+      "type": "resetZoom",
+      "holdMs": 600
+    }
+  ]
+}

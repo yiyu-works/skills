@@ -48,7 +48,7 @@ npx skills add yiyu-works/skills --skill yiyu-anti-slop
 | `01` | **`yiyu-anti-slop`** | 视觉重构 | 洗掉 AI 默认紫蓝渐变、过重发光阴影与拥挤排版，内置 4 套编辑部色板与视觉减法清单。 | [`SKILL.md`](skills/yiyu-anti-slop/SKILL.md) |
 | `02` | **`yiyu-saas-landing`** | 商业转化 | 首屏互动体验、买断锚点定价、软付费墙截断，以及 Creem / Stripe 收款过审条款自查。 | [`SKILL.md`](skills/yiyu-saas-landing/SKILL.md) |
 | `03` | **`yiyu-ai-ux`** | 交互工程 | 解决 AI 对话流式闪烁、抢用户滚动条、15 秒干转圈和断网丢字 4 大高频卡点。 | [`SKILL.md`](skills/yiyu-ai-ux/SKILL.md) |
-| `04` | **`yiyu-motion-launch`** | 推广动效 | 不用剪辑和口播，用代码驱动网页前后对比录屏，输出 9:16（小红书）与 16:9（X）宣传短片。 | [`SKILL.md`](skills/yiyu-motion-launch/SKILL.md) |
+| `04` | **[`yiyu-motion-launch`](skills/yiyu-motion-launch/SKILL.md)** | 推广动效 | 内置 Playwright + FFmpeg 本地导演引擎：代码驱动网页对比录屏，导出 `16:9`、`9:16`（含 18% 安全区）与 `GIF` + 四格质检接触表。 | [`SKILL.md`](skills/yiyu-motion-launch/SKILL.md) |
 | `05` | **`yiyu-cover-craft`** | 视觉资产 | 纯画面无字生图规范 + 左侧暗角安全区前端叠字 + 批量压至 100KB 内。 | [`SKILL.md`](skills/yiyu-cover-craft/SKILL.md) |
 | `06` | **`yiyu-browser-qa`** | 质量验收 | 拒绝“编译通过就上线”：桌面（1280px）+ 手机（390px）双视口零报错、零坏图验收清单。 | [`SKILL.md`](skills/yiyu-browser-qa/SKILL.md) |
 
