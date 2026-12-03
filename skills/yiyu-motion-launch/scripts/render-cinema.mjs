@@ -18,6 +18,7 @@ function parseArgs(argv) {
     style: '',
     bgm: '',
     voiceover: '',
+    voDelayMs: 0,
   };
   for (let i = 2; i < argv.length; i += 1) {
     const a = argv[i];
@@ -27,6 +28,7 @@ function parseArgs(argv) {
     else if (a === '--style') args.style = argv[++i];
     else if (a === '--bgm') args.bgm = argv[++i];
     else if (a === '--voiceover') args.voiceover = argv[++i];
+    else if (a === '--vo-delay-ms') args.voDelayMs = Number(argv[++i]);
     else if (!args.config) args.config = a;
   }
   if (!args.config || !args.outDir) {
@@ -906,29 +908,31 @@ async function renderFormat({ browser, html, width, height, fps, audioPath, outM
   await page.close();
 }
 
-function mixExternalAudio(ffmpeg, synthWavPath, bgmPath, voicePath, durationSec, finalWavPath) {
+function mixExternalAudio(ffmpeg, synthWavPath, bgmPath, voicePath, durationSec, finalWavPath, voDelayMs = 0) {
   if (!bgmPath && !voicePath) return synthWavPath;
 
   const args = ['-y', '-i', synthWavPath];
   const filters = [];
   let idx = 1;
+  const hasVoice = Boolean(voicePath && fs.existsSync(voicePath));
 
   if (bgmPath && fs.existsSync(bgmPath)) {
     args.push('-stream_loop', '-1', '-i', bgmPath);
-    filters.push(`[0:a]volume=0.55[sfx]`);
-    filters.push(`[${idx}:a]atrim=0:${durationSec},afade=t=in:d=0.4,afade=t=out:st=${Math.max(0, durationSec - 1.2)}:d=1.2,volume=0.35[bgm]`);
+    filters.push(`[0:a]volume=${hasVoice ? '0.35' : '0.55'}[sfx]`);
+    filters.push(`[${idx}:a]atrim=0:${durationSec},afade=t=in:d=0.4,afade=t=out:st=${Math.max(0, durationSec - 1.2)}:d=1.2,volume=${hasVoice ? '0.20' : '0.35'}[bgm]`);
     idx += 1;
   } else {
-    filters.push(`[0:a]volume=1.0[sfx]`);
+    filters.push(`[0:a]volume=${hasVoice ? '0.36' : '1.0'}[sfx]`);
   }
 
   const mixInputs = bgmPath ? '[sfx][bgm]' : '[sfx]';
-  if (voicePath && fs.existsSync(voicePath)) {
+  if (hasVoice) {
     args.push('-i', voicePath);
-    filters.push(`[${idx}:a]adelay=450|450,volume=1.15[vo]`);
-    filters.push(`${mixInputs}[vo]amix=inputs=${bgmPath ? 3 : 2}:duration=first:normalize=0[outa]`);
+    const delayPart = voDelayMs > 0 ? `adelay=${voDelayMs}|${voDelayMs},` : '';
+    filters.push(`[${idx}:a]${delayPart}volume=1.35[vo]`);
+    filters.push(`${mixInputs}[vo]amix=inputs=${bgmPath ? 3 : 2}:duration=first:normalize=0,alimiter=limit=0.95[outa]`);
   } else if (bgmPath) {
-    filters.push(`${mixInputs}amix=inputs=2:duration=first:normalize=0[outa]`);
+    filters.push(`${mixInputs}amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[outa]`);
   } else {
     filters.push(`[sfx]anull[outa]`);
   }
@@ -984,7 +988,8 @@ async function main() {
     args.bgm ? path.resolve(args.bgm) : '',
     args.voiceover ? path.resolve(args.voiceover) : '',
     TOTAL_DURATION_SEC,
-    path.join(outDir, '_captures', 'cinema-mixed.wav')
+    path.join(outDir, '_captures', 'cinema-mixed.wav'),
+    args.voDelayMs
   );
 
   const browser = await chromium.launch({ headless: true });

@@ -69,16 +69,19 @@ node skills/yiyu-motion-launch/scripts/render-all.mjs \
 # 1. 单独抓取桌面(1440x900) / 手机(390x844) / Before-After 实机图
 node skills/yiyu-motion-launch/scripts/capture-assets.mjs ./launch.json --out-dir ./output/my-launch
 
-# 2. (可选) 使用免费免 Key 的 edge-tts 生成中文旁白或试听 4 种音色
+# 2. (可选) 使用免费免 Key 的 edge-tts 生成五幕卡点同步旁白（自动裁静音 + 时长对齐不跨幕）
 uv run --with edge-tts python3 skills/yiyu-motion-launch/scripts/generate-voiceover.py \
-  --text "同样的 AI 网页，只改四处设计细节，马上从草台原型变成能收费的产品。" \
+  --segments ./voice-segments.json \
+  --duration 17.6 \
   --voice zh-CN-YunxiNeural \
-  --out ./output/my-launch/voiceover.mp3
+  --rate +8% \
+  --out ./output/my-launch/voiceover-synced.wav
 
-# 3. 渲染 3D 电影短片（支持 --bgm 与 --voiceover 混音；默认自动合成 48kHz 立体声配乐与音效）
+# 3. 渲染 3D 电影短片（支持 --bgm 与 --voiceover 自动混音降噪鸭嘴避让）
 node skills/yiyu-motion-launch/scripts/render-cinema.mjs ./launch.json \
   --out-dir ./output/my-launch \
   --style obsidian-keynote \
+  --voiceover ./output/my-launch/voiceover-synced.wav \
   --formats 16:9,9:16,gif
 
 # 4. 导出小红书 3:4 四联套图 + 1200x630 OG 卡 + _qa_grid.jpg

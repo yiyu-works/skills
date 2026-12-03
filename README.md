@@ -23,6 +23,15 @@
 
 丢给 Agent **一个线上网址或本地开发地址**，自动调起 Playwright 无头浏览器抓取桌面端（`1440×900`）、手机端（`390×844`）与改造前后对照实机素材，一次同步导出 **4 种上线交付物**：
 
+### 🎬 实拍有声演示视频（17.6s · 含中文旁白 + 48kHz 立体声配乐）
+
+<p align="center">
+  <a href="https://ui.yiyuworks.com/examples/yiyu-motion-launch-demo.mp4" title="点击在线播放 1080p 有声高清成片">
+    <img src="skills/yiyu-motion-launch/references/samples/demo-preview.gif" alt="Yiyu Motion Launch v3 Demo Preview" width="840" />
+  </a><br />
+  <sub>👆 点击动图直接浏览器播放 <a href="https://ui.yiyuworks.com/examples/yiyu-motion-launch-demo.mp4"><strong>1080p 有声完整成片 (MP4)</strong></a> &nbsp;·&nbsp; <a href="skills/yiyu-motion-launch/references/samples/demo-16x9.mp4"><strong>仓库内原片</strong></a> &nbsp;·&nbsp; <a href="https://github.com/yiyu-works/skills/releases/tag/v3.0.0"><strong>Release v3.0.0 下载（含 9:16 竖屏版）</strong></a></sub>
+</p>
+
 - **Mode A · `16:9` 3D 电影发布片（`1920×1080`）**：3D 透视拉幕 Before/After + 桌面与 iPhone 同屏演示 + 命令行打字 + 48kHz 立体声环境配乐与动作音效。
 - **Mode B · `9:16` 竖屏短视频（`1080×1920`）**：适配小红书 / 抖音 / 视频号，强制预留底部 18% 平台安全区，可选免费免 Key 的 `edge-tts` 中文/英文旁白。
 - **Mode C · 小红书 `3:4` 四联套图（`1242×1656`）+ OpenGraph 分享卡（`1200×630`）**：封面、对照拆解、双端展示、CTA 行动卡及 `2×2` 质检表一次出齐。
