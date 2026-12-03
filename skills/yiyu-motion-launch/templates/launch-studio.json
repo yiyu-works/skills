@@ -1,0 +1,59 @@
+{
+  "name": "my-product-launch",
+  "style": "editorial-paper",
+  "url": "https://example.com/",
+  "displayUrl": "example.com",
+  "captures": {
+    "desktopUrl": "https://example.com/",
+    "secondaryUrl": "https://example.com/features",
+    "mobileUrl": "https://example.com/",
+    "compare": {
+      "url": "https://example.com/compare",
+      "beforeClick": { "text": "旧版样式" },
+      "afterClick": { "text": "新版样式" }
+    }
+  },
+  "hook": {
+    "badge": "LAUNCH STUDIO SHOWCASE",
+    "title": "把你的网页，变成全套上线宣发物料",
+    "subtitle": "3D 透视短片 · 小红书 3:4 套图 · GitHub OG 分享卡"
+  },
+  "compare": {
+    "headline": "只改 4 处细节，摆脱模板感",
+    "callouts": [
+      "01 去掉紫蓝荧光渐变",
+      "02 1px 细边框代重阴影",
+      "03 收敛一屏主按钮数量",
+      "04 桌面与手机视口双验收"
+    ]
+  },
+  "showcase": {
+    "secondaryDisplayUrl": "example.com/features",
+    "headline": "真实桌面交互 + 手机真机同步出镜",
+    "bullets": [
+      "全屏实机高分截图自动嵌入，零 P 图零失真",
+      "9:16 竖屏底部强制预留 18% 小红书/抖音安全区",
+      "内置 48kHz 立体声环境配乐与动作音效，可选 edge-tts 中文配音"
+    ]
+  },
+  "install": {
+    "command": "npx skills add yiyu-works/skills --skill yiyu-motion-launch"
+  },
+  "deliverables": [
+    { "badge": "MODE A", "title": "16:9 电影发布片", "sub": "X / Product Hunt / B站横屏" },
+    { "badge": "MODE B", "title": "9:16 竖屏短片", "sub": "小红书 / 抖音（含 18% 安全区）" },
+    { "badge": "MODE C", "title": "3:4 高清套图 × 4", "sub": "封面 + 对比 + 拆解 + CTA" }
+  ],
+  "captions": {
+    "act1": "给 AI 一个网址，3 分钟生成全套上线大片",
+    "act2": "Before → After：一目了然看清产品质感跃升",
+    "act3": "桌面交互台 + 390px 真手机排版同步验证",
+    "act4": "一条命令导出视频、GIF 与小红书 3:4 套图"
+  },
+  "endCard": {
+    "badge": "YIYU® · 一鱼实战工坊",
+    "headline": "Build better products.",
+    "brand": "开源 Agent Skill · 一次建景多端复用",
+    "url": "example.com"
+  }
+}
