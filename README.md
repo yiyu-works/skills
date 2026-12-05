@@ -81,6 +81,7 @@ npx skills add yiyu-works/skills --skill yiyu-motion-launch
 | `04` | **[`yiyu-ai-ux`](skills/yiyu-ai-ux/SKILL.md)** | 交互工程 | 解决 AI 对话流式闪烁、抢用户滚动条、15 秒干转圈和断网丢字 4 大高频卡点。 | [`SKILL.md`](skills/yiyu-ai-ux/SKILL.md) |
 | `05` | **[`yiyu-cover-craft`](skills/yiyu-cover-craft/SKILL.md)** | 视觉资产 | 纯画面无字生图规范 + 左侧暗角安全区前端叠字 + 批量压至 100KB 内。 | [`SKILL.md`](skills/yiyu-cover-craft/SKILL.md) |
 | `06` | **[`yiyu-browser-qa`](skills/yiyu-browser-qa/SKILL.md)** | 质量验收 | 拒绝“编译通过就上线”：桌面（1280px）+ 手机（390px）双视口零报错、零坏图验收清单。 | [`SKILL.md`](skills/yiyu-browser-qa/SKILL.md) |
+| `07` | **[`yiyu-craft-3d`](https://github.com/yiyu-works/yiyu-craft-3d)** | 3D 微缩工坊 | 独立仓库：4 种手工材质（木艺/卡纸/纸雕/黏土）× 全离线 Three.js，一键出交互 3D 岛、16:9/9:16 有声片与 3:4 套图（`npx skills add yiyu-works/yiyu-craft-3d`）。 | [在线 3D 岛 ↗](https://ui.yiyuworks.com/examples/yiyu-craft-island/) |
 
 ---
 
