@@ -1,0 +1,103 @@
+/* Yiyu Anti-Slop · 4 Curated Design Palettes & Primitives */
+:root,
+[data-theme="editorial-paper"] {
+  --bg: #fcfbf7;
+  --surface: #ffffff;
+  --surface-subtle: #f5f4ee;
+  --ink: #18181b;
+  --ink-muted: #52525b;
+  --border: rgba(24, 24, 27, 0.12);
+  --border-strong: rgba(24, 24, 27, 0.24);
+  --accent: #b45309;
+  --accent-soft: #fef3c7;
+  --accent-ink: #ffffff;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+  --font-serif: "Newsreader", Georgia, "Songti SC", serif;
+}
+
+[data-theme="obsidian-brass"] {
+  --bg: #12110f;
+  --surface: #1a1815;
+  --surface-subtle: #23201b;
+  --ink: #f2ede4;
+  --ink-muted: #a8a095;
+  --border: rgba(242, 237, 228, 0.1);
+  --border-strong: rgba(242, 237, 228, 0.22);
+  --accent: #e2a856;
+  --accent-soft: rgba(226, 168, 86, 0.14);
+  --accent-ink: #12110f;
+}
+
+[data-theme="warm-reader"] {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --surface-subtle: #f3ede4;
+  --ink: #1f1b16;
+  --ink-muted: #665e54;
+  --border: rgba(31, 27, 22, 0.11);
+  --border-strong: rgba(31, 27, 22, 0.22);
+  --accent: #9a3412;
+  --accent-soft: #ffedd5;
+  --accent-ink: #ffffff;
+}
+
+[data-theme="swiss-grid"] {
+  --bg: #ffffff;
+  --surface: #f4f4f5;
+  --surface-subtle: #e4e4e7;
+  --ink: #09090b;
+  --ink-muted: #52525b;
+  --border: rgba(9, 9, 11, 0.12);
+  --border-strong: rgba(9, 9, 11, 0.28);
+  --accent: #09090b;
+  --accent-soft: #f4f4f5;
+  --accent-ink: #ffffff;
+}
+
+.yiyu-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+
+.yiyu-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.yiyu-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.yiyu-prose {
+  max-width: 68ch;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}

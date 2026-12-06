@@ -1,20 +1,22 @@
 ---
 name: yiyu-browser-qa
-description: Mandatory real-browser verification across desktop (1280x800) and mobile (390x844) viewports checking HTTP status, image loading, layout overflow, and console errors.
+description: Mandatory real-browser verification across desktop (1280x800) and mobile (390x844) viewports; includes a runnable Playwright audit script checking HTTP status, broken images, horizontal overflow, console errors, and capturing screenshots.
 ---
 
-# Yiyu Browser QA · 真浏览器双视口视觉验收
+# Yiyu Browser QA · 真浏览器双视口视觉验收工程包
 
 Use this skill after building or deploying any frontend site, landing page, or static asset update—never declare visual work complete from `npm run build` alone.
 
-## 1. Automated Asset & Network Checks
-- Load the target URL (`localhost` or production HTTPS) and wait for `networkidle`.
-- Assert **zero** console errors and **zero** failed HTTP responses (`>= 400`, especially catching `403 Forbidden` from wrong file permissions or `404` on moved assets).
-- Assert every visible `<img>` satisfies `img.complete && img.naturalWidth > 0`.
+## Engineering Pack Contents
+- [`scripts/qa-audit.mjs`](scripts/qa-audit.mjs): Automated Playwright auditor that tests both Desktop (`1280×800`) and Mobile (`390×844`), asserts `0` console errors, `0` failed HTTP responses (`>= 400`), `0` broken visible images, and `0` horizontal overflow, and saves full-page screenshots + `qa-report.json`.
 
-## 2. Dual-Viewport Visual Inspection
-- **Desktop (`1280×800`)**: Inspect header alignment, multi-column grid symmetry, image aspect ratios, and modal/overlay readability.
-- **Mobile (`390×844`)**: Verify `document.documentElement.scrollWidth <= window.innerWidth` (no horizontal overflow), wrapping behavior on nav pills, and readable contrast.
+## Run Dual-Viewport Audit
 
-## 3. Evidence-Based Sign-off
-- Capture and actually view screenshots before reporting success; list exact verified URLs, viewports, and any remaining issues honestly.
+```bash
+node skills/yiyu-browser-qa/scripts/qa-audit.mjs \
+  http://127.0.0.1:8000 \
+  http://127.0.0.1:8000/pricing \
+  --out ./qa-report
+```
+
+Inspect the generated screenshots in `./qa-report/` before signing off.

@@ -93,13 +93,7 @@ npx skills add yiyu-works/skills --skill yiyu-motion-launch
 
 ---
 
-<details>
-<summary>归档目录：早期 v0.1.0 实验版基础技能（10 个，保留向后兼容）</summary>
-
-- [`readme-polish`](skills/readme-polish) · [`ui-design`](skills/ui-design) · [`frontend-check`](skills/frontend-check) · [`clear-writing`](skills/clear-writing) · [`html-report`](skills/html-report)
-- [`web-slides`](skills/web-slides) · [`web-motion`](skills/web-motion) · [`icon-set`](skills/icon-set) · [`cover-maker`](skills/cover-maker) · [`video-to-article`](skills/video-to-article)
-
-</details>
+> 仅保留经过实战打磨的 6 个旗舰工程级 Skill（含可直接运行的脚本 `scripts/` 与可复制模板 `templates/`），早期实验版已清理归档。
 
 ---
 

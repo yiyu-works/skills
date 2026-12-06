@@ -1,22 +1,19 @@
 ---
 name: yiyu-ai-ux
-description: Implement production-grade AI product UX: flicker-free buffered streaming, non-hijacking smart auto-scroll, phased waiting states, and network-drop recovery.
+description: Production-grade AI product UX engineering pack: includes a framework-agnostic buffered SSE stream controller, a React/TS hook, smart-scroll helpers, and runnable unit tests.
 ---
 
-# Yiyu AI UX · AI 产品交互体验工程
+# Yiyu AI UX · AI 产品交互体验工程包
 
 Use this skill whenever building AI chat interfaces, streaming generators, async image/video tools, or long-running LLM workflows.
 
-## 1. Flicker-Free Streaming Output
-- **Decouple network chunks from DOM commits**: Buffer incoming SSE deltas in a ref and flush on a steady `requestAnimationFrame` / `30ms` cadence instead of re-parsing full Markdown on every 2-token packet.
-- **Lock historical turns**: Memoize completed messages so active streaming only re-renders the active assistant turn.
-- **Stabilize unclosed fences**: Pre-reserve monospace container height when an opening code fence (```` ``` ````) arrives so buttons below do not jitter.
+## Engineering Pack Contents
+- [`templates/resilient-stream.js`](templates/resilient-stream.js): Framework-agnostic ES module (`createStreamController`, `isNearBottom`, `waitPhaseLabel`) with 30ms buffered DOM commits, non-hijacking smart-scroll (`< 80px`), phased waiting labels (`> 1.5s`), non-destructive abort preservation, and hidden-tab title notification.
+- [`templates/useResilientStream.ts`](templates/useResilientStream.ts): Drop-in React/TypeScript hook with `start()`, `resume()`, `abort()`, and `handleScroll`.
+- [`scripts/test-ux-stream.mjs`](scripts/test-ux-stream.mjs): Runnable Node test suite verifying buffering, smart-scroll thresholds, and partial-output preservation on network drops.
 
-## 2. Non-Hijacking Smart Scroll
-- Track whether the user is near the bottom (`scrollHeight - scrollTop - clientHeight < 80`).
-- Auto-scroll **only** when sticky-bottom is active; immediately yield control if the user scrolls upward, and offer a subtle "Jump to bottom" pill.
+## Run Verification
 
-## 3. Calm Waiting & Resilience
-- Replace static spinners after `1.5s` TTFT with phased progress copy (e.g. `理解上下文 → 构思结构 → 精细排版`).
-- On `AbortError` or network drop, **never wipe partial output**—preserve generated text and render a non-destructive "Continue from here" retry button.
-- On long async jobs (> 15s), update `document.title` when `document.hidden` is true so users browsing another tab know when output is ready.
+```bash
+node skills/yiyu-ai-ux/scripts/test-ux-stream.mjs
+```
