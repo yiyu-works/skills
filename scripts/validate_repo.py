@@ -3,7 +3,7 @@
 import ast,json,re,sys,xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-NAMES={'yiyu-motion-launch','yiyu-anti-slop','yiyu-saas-landing','yiyu-ai-ux','yiyu-cover-craft','yiyu-browser-qa'}
+NAMES={'yiyu-motion-launch','yiyu-anti-slop'}
 
 def validate(root=ROOT):
     errors=[]
@@ -40,5 +40,5 @@ def validate(root=ROOT):
     return errors
 if __name__=='__main__':
     errors=validate()
-    print('\n'.join(errors) if errors else 'Six flagship skill packages and referenced resources validated.')
+    print('\n'.join(errors) if errors else 'Two flagship skill packages and referenced resources validated.')
     sys.exit(bool(errors))

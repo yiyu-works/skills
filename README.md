@@ -52,7 +52,7 @@
 ## 快速安装 · Quick Start
 
 ```bash
-# 安装全部 6 个一鱼实战技能
+# 安装全部 2 个一鱼核心技能
 npx skills add yiyu-works/skills
 
 # 或单独安装王牌上线宣发工坊
@@ -69,19 +69,15 @@ npx skills add yiyu-works/skills --skill yiyu-motion-launch
 
 ---
 
-## 全量实战技能矩阵 · 6 Flagship Skills
+## 核心实战技能 · Flagship Skills
 
-每个技能都针对独立开发者做 AI 产品时的真实卡点，并在 [ui.yiyuworks.com](https://ui.yiyuworks.com) 配有**在线可交互工作台**：
+精选保留最硬核、最实用的开源工程代表作，配合 [yiyuworks.com](https://yiyuworks.com) 与 [ui.yiyuworks.com](https://ui.yiyuworks.com) 使用：
 
 | 编号 | Skill | 分类 | 解决什么真实问题？ | 源码 |
 | :---: | :--- | :---: | :--- | :---: |
 | `01` | **[`yiyu-motion-launch`](skills/yiyu-motion-launch/SKILL.md)** | 上线宣发（王牌） | 丢一个网址，一次导出 `16:9` 3D 电影片、`9:16` 竖屏、小红书 `3:4` 四联套图、`1200×630` OG 卡、README GIF 与 48kHz 立体声配乐。 | [`SKILL.md`](skills/yiyu-motion-launch/SKILL.md) |
-| `02` | **[`yiyu-anti-slop`](skills/yiyu-anti-slop/SKILL.md)** | 视觉重构 | 洗掉 AI 默认紫蓝渐变、过重发光阴影与拥挤排版，内置 4 套编辑部色板与视觉减法清单。 | [`SKILL.md`](skills/yiyu-anti-slop/SKILL.md) |
-| `03` | **[`yiyu-saas-landing`](skills/yiyu-saas-landing/SKILL.md)** | 商业转化 | 首屏互动体验、买断锚点定价、软付费墙截断，以及 Creem / Stripe 收款过审条款自查。 | [`SKILL.md`](skills/yiyu-saas-landing/SKILL.md) |
-| `04` | **[`yiyu-ai-ux`](skills/yiyu-ai-ux/SKILL.md)** | 交互工程 | 解决 AI 对话流式闪烁、抢用户滚动条、15 秒干转圈和断网丢字 4 大高频卡点。 | [`SKILL.md`](skills/yiyu-ai-ux/SKILL.md) |
-| `05` | **[`yiyu-cover-craft`](skills/yiyu-cover-craft/SKILL.md)** | 视觉资产 | 纯画面无字生图规范 + 左侧暗角安全区前端叠字 + 批量压至 100KB 内。 | [`SKILL.md`](skills/yiyu-cover-craft/SKILL.md) |
-| `06` | **[`yiyu-browser-qa`](skills/yiyu-browser-qa/SKILL.md)** | 质量验收 | 拒绝“编译通过就上线”：桌面（1280px）+ 手机（390px）双视口零报错、零坏图验收清单。 | [`SKILL.md`](skills/yiyu-browser-qa/SKILL.md) |
-| `07` | **[`yiyu-craft-3d`](https://github.com/yiyu-works/yiyu-craft-3d)** | 3D 微缩工坊 | 独立仓库：4 种手工材质（木艺/卡纸/纸雕/黏土）× 全离线 Three.js，一键出交互 3D 岛、16:9/9:16 有声片与 3:4 套图（`npx skills add yiyu-works/yiyu-craft-3d`）。 | [在线 3D 岛 ↗](https://ui.yiyuworks.com/examples/yiyu-craft-island/) |
+| `02` | **[`yiyu-anti-slop`](skills/yiyu-anti-slop/SKILL.md)** | 视觉重构 | 洗掉 AI 默认紫蓝渐变、过重发光阴影与拥挤排版，内置编辑部 `tokens.css` 与自动审计脚本 `audit-slop.mjs`。 | [`SKILL.md`](skills/yiyu-anti-slop/SKILL.md) |
+| `03` | **[`yiyu-craft-3d`](https://github.com/yiyu-works/yiyu-craft-3d)** | 3D 微缩工坊 | 独立仓库：4 种手工材质（木艺/卡纸/纸雕/黏土）× 全离线 Three.js，一键出交互 3D 岛、16:9/9:16 有声片与 3:4 套图（`npx skills add yiyu-works/yiyu-craft-3d`）。 | [在线 3D 岛 ↗](https://ui.yiyuworks.com/examples/yiyu-craft-island/) |
 
 ---
 
@@ -93,7 +89,7 @@ npx skills add yiyu-works/skills --skill yiyu-motion-launch
 
 ---
 
-> 仅保留经过实战打磨的 6 个旗舰工程级 Skill（含可直接运行的脚本 `scripts/` 与可复制模板 `templates/`），早期实验版已清理归档。
+> 本仓库精简聚焦于 `yiyu-motion-launch` 与 `yiyu-anti-slop` 2 个核心工程包（配合独立仓库 `yiyu-craft-3d`），其余早期实验性技能已清理移除，专注打磨独立产品。
 
 ---
 
