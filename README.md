@@ -83,9 +83,9 @@ npx skills add yiyu-works/skills --skill yiyu-motion-launch
 
 ## 配套生态 · YIYU Ecosystem
 
-- **🧪 [Yiyu UI 2.0 (`ui.yiyuworks.com`)](https://ui.yiyuworks.com)** — 6 个在线交互工作台：现场切换去 AI 味色板、测试流式断网续传、模拟软付费墙、预览 9:16 分镜轴。
-- **📖 [一鱼手册 (`book.yiyuworks.com`)](https://book.yiyuworks.com)** — 大白话交互式实战指南，把每个技能背后的踩坑复盘与完整代码讲透。
-- **🌐 [一鱼工作室 (`yiyuworks.com`)](https://yiyuworks.com)** — 品牌主页与全线产品入口。
+- **🧪 [Yiyu UI 2.0 (`ui.yiyuworks.com`)](https://ui.yiyuworks.com)** — 3 个精选在线交互工作台：现场切换去 AI 味色板、预览 9:16 分镜轴与实时把玩 3D 微缩海岛。
+- **📖 [一鱼手册 (`book.yiyuworks.com`)](https://book.yiyuworks.com)** — 3 篇全免费互动造物实录，拆解去 AI 味、Juice-1 实测对比与 3 页面极简结构。
+- **🌐 [一鱼工作室 (`yiyuworks.com`)](https://yiyuworks.com)** — 独立产品与开源代表作入口。
 
 ---
 
